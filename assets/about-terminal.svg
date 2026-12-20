@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 194" width="860" height="194" role="img" aria-label="Tayyabali Shaikh live system telemetry card — ECE Student at MMEC, IoT and Embedded Systems, React Native and Expo Developer">
+  <defs>
+    <filter id="tglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="tsheet" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <linearGradient id="border-flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363d"/>
+      <stop offset="35%" stop-color="#58a6ff" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#39d0d8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#a371f7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#30363d"/>
+    </linearGradient>
+
+    <linearGradient id="scan-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39d0d8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39d0d8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ecg-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.2"/>
+      <stop offset="45%" stop-color="#39d0d8" stop-opacity="0.95"/>
+      <stop offset="85%" stop-color="#a371f7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Reveal clip paths for live typewriter feel on each telemetry row -->
+    <clipPath id="reveal-1">
+      <rect x="28" y="48" height="24" width="0">
+        <animate attributeName="width" values="0;0;780;780;0" keyTimes="0;0.04;0.24;0.90;0.96" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal-2">
+      <rect x="28" y="75" height="24" width="0">
+        <animate attributeName="width" values="0;0;780;780;0" keyTimes="0;0.18;0.38;0.90;0.96" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal-3">
+      <rect x="28" y="102" height="24" width="0">
+        <animate attributeName="width" values="0;0;780;780;0" keyTimes="0;0.32;0.52;0.90;0.96" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal-4">
+      <rect x="28" y="129" height="24" width="0">
+        <animate attributeName="width" values="0;0;780;780;0" keyTimes="0;0.46;0.66;0.90;0.96" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="858" height="192" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .hdr  { font-size: 11.5px; fill: #8b949e; letter-spacing: 0.4px; }
+    .key  { font-size: 13.5px; fill: #58a6ff; font-weight: 600; }
+    .sep  { font-size: 13.5px; fill: #484f58; }
+    .val  { font-size: 13.5px; fill: #c9d1d9; }
+    .hi   { font-size: 13.5px; fill: #f0f6fc; font-weight: 600; }
+    .cy   { font-size: 13.5px; fill: #39d0d8; }
+    .vi   { font-size: 13.5px; fill: #a371f7; }
+    .pill { font-size: 10.5px; fill: #8b949e; letter-spacing: 0.6px; }
+    .ok   { font-size: 10.5px; fill: #39d0d8; font-weight: 600; letter-spacing: 0.8px; }
+  </style>
+
+  <!-- Card shell -->
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="858" height="192" rx="12" fill="url(#card-bg)"/>
+
+    <!-- Subtle internal ambient corner glows -->
+    <circle cx="90" cy="40" r="80" fill="#58a6ff" opacity="0.06" filter="url(#tsheet)"/>
+    <circle cx="770" cy="155" r="90" fill="#a371f7" opacity="0.07" filter="url(#tsheet)"/>
+
+    <!-- Subtle vertical radar scan sweep inside card -->
+    <rect x="0" y="34" width="860" height="2" fill="url(#scan-line)" opacity="0.55">
+      <animate attributeName="y" values="36;162;36" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.1;0.9;1" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Header bar -->
+    <rect x="1" y="1" width="858" height="34" fill="#161b22" opacity="0.92"/>
+    <line x1="1" y1="35" x2="859" y2="35" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Minimal window nodes -->
+    <circle cx="22" cy="18" r="4.2" fill="#30363d"/>
+    <circle cx="38" cy="18" r="4.2" fill="#30363d"/>
+    <circle cx="54" cy="18" r="4.2" fill="#58a6ff" opacity="0.75">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Terminal title -->
+    <text x="72" y="22" class="mono hdr">~/tayyabali7200  —  profile.telemetry</text>
+
+    <!-- Live mini waveform in top-right -->
+    <path d="M 650 18 L 664 18 L 669 10 L 675 26 L 681 13 L 686 21 L 692 18 L 718 18"
+          fill="none" stroke="url(#ecg-grad)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="36 60" filter="url(#tglow)">
+      <animate attributeName="stroke-dashoffset" from="96" to="0" dur="2.0s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Live ONLINE beacon -->
+    <circle cx="742" cy="18" r="3.4" fill="#39d0d8" filter="url(#tglow)">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="742" cy="18" r="3.4" fill="none" stroke="#39d0d8" stroke-width="1">
+      <animate attributeName="r" values="3.4;10" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="754" y="21.5" class="mono ok">ONLINE</text>
+
+    <!-- Row 1: Identity -->
+    <g clip-path="url(#reveal-1)">
+      <text x="28" y="65" class="mono">
+        <tspan class="key">▸ identity</tspan><tspan class="sep">  :  </tspan><tspan class="hi">Tayyabali Shaikh</tspan><tspan class="val">  ·  ECE Student @ MMEC</tspan>
+      </text>
+    </g>
+
+    <!-- Row 2: Hardware -->
+    <g clip-path="url(#reveal-2)">
+      <text x="28" y="92" class="mono">
+        <tspan class="key">▸ hardware</tspan><tspan class="sep">  :  </tspan><tspan class="cy">ESP32</tspan><tspan class="sep">  ·  </tspan><tspan class="cy">Arduino</tspan><tspan class="sep">  ·  </tspan><tspan class="val">IoT &amp; Embedded Systems</tspan>
+      </text>
+    </g>
+
+    <!-- Row 3: Software -->
+    <g clip-path="url(#reveal-3)">
+      <text x="28" y="119" class="mono">
+        <tspan class="key">▸ software</tspan><tspan class="sep">  :  </tspan><tspan class="vi">React Native</tspan><tspan class="sep">  ·  </tspan><tspan class="vi">Expo</tspan><tspan class="sep">  ·  </tspan><tspan class="val">TypeScript &amp; Supabase</tspan>
+      </text>
+    </g>
+
+    <!-- Row 4: Mission with inline blinking cursor (exact position on every OS/font) -->
+    <g clip-path="url(#reveal-4)">
+      <text x="28" y="146" class="mono">
+        <tspan class="key">▸ mission </tspan><tspan class="sep">  :  </tspan><tspan class="hi">Bridging hardware &amp; software into real products</tspan><tspan fill="#39d0d8"> ▍<animate attributeName="opacity" values="0;0;1;0;1;0;1;0;1;0" keyTimes="0;0.64;0.66;0.72;0.76;0.80;0.84;0.88;0.91;1" dur="12s" repeatCount="indefinite"/></tspan>
+      </text>
+    </g>
+
+    <!-- Bottom live signal bar -->
+    <line x1="1" y1="164" x2="859" y2="164" stroke="#21262d" stroke-width="1"/>
+    <line x1="20" y1="164" x2="840" y2="164" stroke="url(#ecg-grad)" stroke-width="1.6" stroke-dasharray="90 760" filter="url(#tglow)">
+      <animate attributeName="stroke-dashoffset" from="850" to="-120" dur="3.6s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Footer telemetry status ticker -->
+    <text x="28" y="182" class="mono pill">
+      <tspan fill="#58a6ff">SYS</tspan>  [ESP32 + EXPO]   <tspan fill="#30363d">│</tspan>   <tspan fill="#39d0d8">BUILD</tspan>  COMMUNITYCONNECT   <tspan fill="#30363d">│</tspan>   <tspan fill="#a371f7">MODE</tspan>  OPEN TO OPPORTUNITIES
+    </text>
+    <text x="745" y="182" class="mono pill" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite"/>
+      SIGNAL 100%
+    </text>
+  </g>
+
+  <!-- Crisp outer border + animated glowing energy brackets -->
+  <rect x="1" y="1" width="858" height="192" rx="12" fill="none" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="192" rx="12" fill="none" stroke="url(#border-flow)" stroke-width="1.2" opacity="0.55">
+    <animate attributeName="opacity" values="0.25;0.75;0.25" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

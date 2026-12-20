@@ -9,12 +9,13 @@
 
 <br />
 
-<!-- Animated Typing Tagline (JetBrains Mono) -->
+<!-- Animated Live Telemetry About Card -->
 <p align="center">
   <a href="https://github.com/tayyabali7200">
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=760&height=48&lines=ECE+Student+%40+Maratha+Mandal+Engineering+College;IoT+%26+Embedded+Systems+%E2%80%A2+ESP32+%2F+Arduino;Full-Stack+Mobile+Apps+%E2%80%A2+React+Native+%26+Expo;Bridging+Hardware+%26+Software"
-      alt="Animated tagline: ECE Student @ Maratha Mandal Engineering College; IoT & Embedded Systems • ESP32 / Arduino; Full-Stack Mobile Apps • React Native & Expo; Bridging Hardware & Software"
+      src="./assets/about-terminal.svg"
+      alt="Live telemetry card: Tayyabali Shaikh — ECE Student at MMEC, ESP32 & Arduino IoT, React Native & Expo Developer, Bridging hardware and software into real products"
+      width="100%"
     />
   </a>
 </p>
