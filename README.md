@@ -1,7 +1,7 @@
 <!-- Hero Header Banner -->
 <div align="center">
   <img
-    src="./assets/hero-header.jpg"
+    src="./assets/hero-header.svg"
     alt="Tayyabali Shaikh — ECE, IoT & Embedded Systems, App Developer"
     width="100%"
   />
@@ -142,7 +142,7 @@
 <!-- Minimalist Signal-Wave Footer Banner -->
 <div align="center">
   <img
-    src="./assets/hero-footer.jpg"
+    src="./assets/hero-footer.svg"
     alt="Minimalist blue, cyan, and violet signal-wave footer"
     width="100%"
   />
