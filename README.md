@@ -46,7 +46,7 @@
 
 <div align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=tayyabali7200&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7&row=1"
+    src="https://trophy.ryglcloud.net/?username=tayyabali7200&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7&row=1"
     alt="GitHub Profile Trophies for tayyabali7200"
   />
 </div>
@@ -150,7 +150,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=tayyabali7200&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=tayyabali7200&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"
     alt="tayyabali7200 GitHub stats card"
     height="185"
   />
@@ -174,7 +174,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=tayyabali7200&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=ffffff"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tayyabali7200&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=ffffff"
     alt="tayyabali7200 contribution activity graph"
     width="100%"
   />
