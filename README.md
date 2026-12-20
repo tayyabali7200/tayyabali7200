@@ -9,12 +9,12 @@
 
 <br />
 
-<!-- Animated Live Telemetry About Card -->
+<!-- Animated Live Profile HUD Card -->
 <p align="center">
   <a href="https://github.com/tayyabali7200">
     <img
-      src="./assets/about-terminal.svg"
-      alt="Live telemetry card: Tayyabali Shaikh — ECE Student at MMEC, ESP32 & Arduino IoT, React Native & Expo Developer, Bridging hardware and software into real products"
+      src="./assets/profile-hud.svg"
+      alt="Tayyabali Shaikh — ECE Student @ Maratha Mandal Engineering College (MMEC); IoT & Embedded Systems Builder (ESP32 / Arduino); Full-Stack App Developer (React Native & Expo); Bridging Hardware & Software"
       width="100%"
     />
   </a>

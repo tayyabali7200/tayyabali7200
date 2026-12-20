@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 202" width="880" height="202" role="img" aria-label="Tayyabali Shaikh — ECE Student at Maratha Mandal Engineering College (MMEC); IoT &amp; Embedded Systems Builder (ESP32 / Arduino); Full-Stack App Developer (React Native &amp; Expo); Bridging Hardware &amp; Software">
+  <defs>
+    <filter id="hglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="hsheet" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <linearGradient id="hud-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="52%" stop-color="#111826"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <linearGradient id="hud-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363d"/>
+      <stop offset="28%" stop-color="#58a6ff" stop-opacity="0.85"/>
+      <stop offset="52%" stop-color="#39d0d8" stop-opacity="1"/>
+      <stop offset="76%" stop-color="#a371f7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#30363d"/>
+    </linearGradient>
+
+    <linearGradient id="hud-row-hi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39d0d8" stop-opacity="0.18"/>
+      <stop offset="40%" stop-color="#58a6ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.01"/>
+    </linearGradient>
+
+    <linearGradient id="hud-ecg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.25"/>
+      <stop offset="45%" stop-color="#39d0d8" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#a371f7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="hud-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39d0d8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Static clipPath only — never animate inside clipPath -->
+    <clipPath id="hud-clip">
+      <rect x="1" y="1" width="878" height="200" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hud-clip)">
+    <!-- Solid card base -->
+    <rect x="1" y="1" width="878" height="200" rx="12" fill="url(#hud-bg)"/>
+
+    <!-- Subtle ambient corner blooms -->
+    <circle cx="95" cy="50" r="90" fill="#58a6ff" opacity="0.08" filter="url(#hsheet)"/>
+    <circle cx="790" cy="155" r="95" fill="#a371f7" opacity="0.08" filter="url(#hsheet)"/>
+
+    <!-- Top header bar -->
+    <rect x="1" y="1" width="878" height="35" fill="#161b22"/>
+    <line x1="1" y1="36" x2="879" y2="36" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Minimal window nodes -->
+    <circle cx="22" cy="18.5" r="4.2" fill="#30363d"/>
+    <circle cx="38" cy="18.5" r="4.2" fill="#30363d"/>
+    <circle cx="54" cy="18.5" r="4.2" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Title -->
+    <text x="72" y="22.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" fill="#8b949e" letter-spacing="0.3">~/tayyabali7200  —  profile.hud</text>
+
+    <!-- Live mini ECG waveform -->
+    <path d="M 658 18.5 L 672 18.5 L 677 10 L 683 27 L 689 13 L 694 22 L 700 18.5 L 732 18.5"
+          fill="none" stroke="url(#hud-ecg)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="38 62" filter="url(#hglow)">
+      <animate attributeName="stroke-dashoffset" from="100" to="0" dur="1.9s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Pulsing ONLINE beacon -->
+    <circle cx="760" cy="18.5" r="3.4" fill="#39d0d8" filter="url(#hglow)">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="18.5" r="3.4" fill="none" stroke="#39d0d8" stroke-width="1">
+      <animate attributeName="r" values="3.4;10" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.72;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="772" y="22" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" fill="#39d0d8" font-weight="600" letter-spacing="0.8">ONLINE</text>
+
+    <!-- Smooth sliding active-row spotlight (steps cleanly 01 → 02 → 03 → 04) -->
+    <g>
+      <rect x="14" y="46" width="852" height="27" rx="6" fill="url(#hud-row-hi)">
+        <animate attributeName="y" values="46;46;75;75;104;104;133;133;46" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="50" width="3" height="19" rx="1.5" fill="#58a6ff" filter="url(#hglow)">
+        <animate attributeName="y" values="50;50;79;79;108;108;137;137;50" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#58a6ff;#58a6ff;#39d0d8;#39d0d8;#a371f7;#a371f7;#39d0d8;#39d0d8;#58a6ff" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Row 01: ECE Student @ Maratha Mandal Engineering College (MMEC) -->
+    <g>
+      <circle cx="30" cy="59.5" r="2.8" fill="#58a6ff" filter="url(#hglow)">
+        <animate attributeName="opacity" values="1;1;0.35;0.35;1" keyTimes="0;0.20;0.25;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="42" y="63.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" fill="#484f58">01</text>
+      <text x="68" y="64" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13.2" fill="#f0f6fc">
+        <tspan fill="#58a6ff" font-weight="600">ECE Student</tspan><tspan fill="#8b949e"> @ </tspan><tspan fill="#c9d1d9">Maratha Mandal Engineering College (MMEC)</tspan>
+      </text>
+      <animate attributeName="opacity" values="1;1;0.78;0.78;1" keyTimes="0;0.20;0.25;0.95;1" dur="10s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Row 02: IoT & Embedded Systems Builder (ESP32 / Arduino) -->
+    <g>
+      <circle cx="30" cy="88.5" r="2.8" fill="#39d0d8" filter="url(#hglow)">
+        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35;0.35" keyTimes="0;0.20;0.25;0.45;0.50;1" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="42" y="92.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" fill="#484f58">02</text>
+      <text x="68" y="93" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13.2" fill="#f0f6fc">
+        <tspan fill="#39d0d8" font-weight="600">IoT &amp; Embedded Systems Builder</tspan><tspan fill="#8b949e">  (</tspan><tspan fill="#c9d1d9">ESP32 / Arduino</tspan><tspan fill="#8b949e">)</tspan>
+      </text>
+      <animate attributeName="opacity" values="0.78;0.78;1;1;0.78;0.78" keyTimes="0;0.20;0.25;0.45;0.50;1" dur="10s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Row 03: Full-Stack App Developer (React Native & Expo) -->
+    <g>
+      <circle cx="30" cy="117.5" r="2.8" fill="#a371f7" filter="url(#hglow)">
+        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35;0.35" keyTimes="0;0.45;0.50;0.70;0.75;1" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="42" y="121.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" fill="#484f58">03</text>
+      <text x="68" y="122" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13.2" fill="#f0f6fc">
+        <tspan fill="#a371f7" font-weight="600">Full-Stack App Developer</tspan><tspan fill="#8b949e">  (</tspan><tspan fill="#c9d1d9">React Native &amp; Expo</tspan><tspan fill="#8b949e">)</tspan>
+      </text>
+      <animate attributeName="opacity" values="0.78;0.78;1;1;0.78;0.78" keyTimes="0;0.45;0.50;0.70;0.75;1" dur="10s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Row 04: Bridging Hardware & Software -->
+    <g>
+      <circle cx="30" cy="146.5" r="2.8" fill="#39d0d8" filter="url(#hglow)">
+        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35" keyTimes="0;0.70;0.75;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <text x="42" y="150.5" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" fill="#484f58">04</text>
+      <text x="68" y="151" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13.2" fill="#f0f6fc">
+        <tspan fill="#f0f6fc" font-weight="600">Bridging Hardware &amp; Software</tspan><tspan fill="#8b949e">  —  turning circuits &amp; code into real products</tspan><tspan fill="#39d0d8"> ▍<animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/></tspan>
+      </text>
+      <animate attributeName="opacity" values="0.78;0.78;1;1;0.78" keyTimes="0;0.70;0.75;0.95;1" dur="10s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Live signal sweep on bottom divider -->
+    <line x1="1" y1="169" x2="879" y2="169" stroke="#21262d" stroke-width="1"/>
+    <line x1="16" y1="169" x2="864" y2="169" stroke="url(#hud-ecg)" stroke-width="1.8" stroke-dasharray="110 780" filter="url(#hglow)">
+      <animate attributeName="stroke-dashoffset" from="890" to="-130" dur="3.4s" repeatCount="indefinite"/>
+    </line>
+    <rect x="-120" y="168" width="120" height="2" fill="url(#hud-sweep)">
+      <animate attributeName="x" from="-120" to="880" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Footer telemetry status bar -->
+    <text x="28" y="189" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" fill="#8b949e" letter-spacing="0.55">
+      <tspan fill="#58a6ff" font-weight="600">SYS</tspan><tspan>  ESP32 + EXPO   </tspan><tspan fill="#30363d">│</tspan><tspan>   </tspan><tspan fill="#39d0d8" font-weight="600">BUILD</tspan><tspan>  COMMUNITYCONNECT   </tspan><tspan fill="#30363d">│</tspan><tspan>   </tspan><tspan fill="#a371f7" font-weight="600">MODE</tspan><tspan>  OPEN TO OPPORTUNITIES</tspan>
+    </text>
+    <text x="770" y="189" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" fill="#39d0d8" font-weight="600" letter-spacing="0.6">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+      SIGNAL 100%
+    </text>
+  </g>
+
+  <!-- Crisp border + animated glowing energy frame -->
+  <rect x="1" y="1" width="878" height="200" rx="12" fill="none" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="878" height="200" rx="12" fill="none" stroke="url(#hud-border)" stroke-width="1.2" opacity="0.5">
+    <animate attributeName="opacity" values="0.22;0.78;0.22" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
